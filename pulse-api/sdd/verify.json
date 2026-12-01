@@ -3,10 +3,10 @@
   "_description": "Comandos de verificación quick (por task) y full (por bloque) de cada subproyecto, que corre pnpm sdd:verify; es dato del proyecto y el update del kit nunca lo pisa.",
   "apps/pulse-api": {
     "quick": [
-      "pnpm run test"
+      "pnpm run test --maxWorkers={max_workers}"
     ],
     "full": [
-      "pnpm run test",
+      "pnpm run test --maxWorkers={max_workers}",
       "pnpm run build"
     ]
   }

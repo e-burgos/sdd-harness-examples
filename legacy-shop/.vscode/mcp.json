@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "sdd": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "sdd/scripts/sdd-mcp.mjs"
+      ]
+    }
+  }
+}
